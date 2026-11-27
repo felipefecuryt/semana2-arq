@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 940" width="1060" height="940">
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round"/></marker><marker id="block" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1.5 L11,6 L1,10.5 Z" fill="context-stroke" stroke="none"/></marker></defs>
+<rect width="1060" height="940" fill="#FFFFFF"/>
+<text x="55" y="52" font-size="25" font-weight="700" fill="#1B1F24" font-family="Helvetica, Arial, sans-serif">Jogo Multiplayer — Diagrama de Containers (C4 nível 2)</text>
+<text x="55" y="76" font-size="13.5" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">Estilo arquitetural: Cliente-Servidor autoritativo com canal de tempo real</text>
+<line x1="55" y1="92" x2="1005" y2="92" stroke="#D5DAE1"/>
+<path d="M180 171 L240 171" fill="none" stroke="#5A626E" stroke-width="1.6" marker-end="url(#open)"/>
+<path d="M490 152 L700 152" fill="none" stroke="#C9302C" stroke-width="1.6" stroke-dasharray="2 5" marker-end="url(#open)"/>
+<path d="M700 196 L490 196" fill="none" stroke="#C9302C" stroke-width="1.6" stroke-dasharray="2 5" marker-end="url(#open)"/>
+<path d="M420 217 L420 260 L560 260 L560 300" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M280 217 L280 300" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M720 340 L790 340 L790 225" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M595 392 L595 490" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M185 392 L185 490" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M900 225 L900 655" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M360 655 L360 350 L310 350" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="60" y="135" width="120" height="72" rx="4" fill="#F7F8FA" stroke="#B8C0CC" stroke-width="1.8"/>
+<text x="120.0" y="152" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;pessoa&#187;</text>
+<text x="120.0" y="168" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Jogador</text>
+<text x="120.0" y="184" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">joga a partida</text>
+<rect x="240" y="125" width="250" height="92" rx="4" fill="#F2F4F7" stroke="#8A94A6" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="464" y="133" width="16" height="12" rx="1"/><rect x="460" y="135" width="8" height="3.2"/><rect x="460" y="140" width="8" height="3.2"/></g>
+<text x="365.0" y="142" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;container&#187;</text>
+<text x="365.0" y="158" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Cliente do Jogo</text>
+<text x="365.0" y="174" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Unity / C++ — PC, console e mobile</text>
+<text x="365.0" y="187" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">prevê o estado local (prediction)</text>
+<rect x="700" y="125" width="290" height="100" rx="4" fill="#E7F6EC" stroke="#4FA26B" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="964" y="133" width="16" height="12" rx="1"/><rect x="960" y="135" width="8" height="3.2"/><rect x="960" y="140" width="8" height="3.2"/></g>
+<text x="845.0" y="142" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;container&#187;</text>
+<text x="845.0" y="158" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Game Server</text>
+<text x="845.0" y="173" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Autoritativo</text>
+<text x="845.0" y="189" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">1 processo por partida — 30 ticks/s</text>
+<text x="845.0" y="202" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">é o dono do estado da partida</text>
+<rect x="60" y="300" width="250" height="92" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="284" y="308" width="16" height="12" rx="1"/><rect x="280" y="310" width="8" height="3.2"/><rect x="280" y="315" width="8" height="3.2"/></g>
+<text x="185.0" y="317" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;container&#187;</text>
+<text x="185.0" y="333" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de Perfil e Conta</text>
+<text x="185.0" y="349" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">REST/HTTPS — login, skins,</text>
+<text x="185.0" y="362" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">progressão e ranking</text>
+<rect x="470" y="300" width="250" height="92" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="694" y="308" width="16" height="12" rx="1"/><rect x="690" y="310" width="8" height="3.2"/><rect x="690" y="315" width="8" height="3.2"/></g>
+<text x="595.0" y="317" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;container&#187;</text>
+<text x="595.0" y="333" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de Matchmaking</text>
+<text x="595.0" y="349" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">REST/HTTPS — forma a partida</text>
+<text x="595.0" y="362" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">e aloca um Game Server</text>
+<g fill="#F3EEFF" stroke="#8E74D6" stroke-width="1.6"><path d="M60 499 L60 565 A125.0 9 0 0 0 310 565 L310 499 Z"/><ellipse cx="185.0" cy="499" rx="125.0" ry="9"/></g>
+<text x="185.0" y="513" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;database&#187;</text>
+<text x="185.0" y="529" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">BD de Perfis</text>
+<text x="185.0" y="545" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">PostgreSQL</text>
+<g fill="#FFF0E5" stroke="#E08A3C" stroke-width="1.6"><path d="M470 499 L470 565 A125.0 9 0 0 0 720 565 L720 499 Z"/><ellipse cx="595.0" cy="499" rx="125.0" ry="9"/></g>
+<text x="595.0" y="513" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;database&#187;</text>
+<text x="595.0" y="529" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Cache de Sessões</text>
+<text x="595.0" y="545" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Redis — fila de espera e</text>
+<text x="595.0" y="558" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">servidores livres</text>
+<rect x="60" y="655" width="930" height="64" rx="4" fill="#FFF6E0" stroke="#D6A419" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="964" y="663" width="16" height="12" rx="1"/><rect x="960" y="665" width="8" height="3.2"/><rect x="960" y="670" width="8" height="3.2"/></g>
+<text x="525.0" y="672" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;container&#187;</text>
+<text x="525.0" y="688" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Fila de Eventos — telemetria e resultado da partida</text>
+<text x="525.0" y="704" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">assíncrono, fora do laço do jogo</text>
+<rect x="194.7" y="162.2" width="30.5" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="210.0" y="172.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">joga</text>
+<rect x="541.3" y="137.0" width="107.5" height="30.0" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="595.0" y="147.5" font-size="9.5" fill="#C9302C" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">comandos do jogador</text><text x="595.0" y="160.0" font-size="9.5" fill="#C9302C" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">UDP ~60 Hz</text>
+<rect x="541.3" y="181.0" width="107.5" height="30.0" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="595.0" y="191.5" font-size="9.5" fill="#C9302C" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">snapshots de estado</text><text x="595.0" y="204.0" font-size="9.5" fill="#C9302C" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">UDP ~30 Hz</text>
+<rect x="451.7" y="245.0" width="76.7" height="30.0" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="490.0" y="255.5" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">POST /partida</text><text x="490.0" y="268.0" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">REST/HTTPS</text>
+<rect x="239.1" y="243.5" width="81.8" height="30.0" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="280.0" y="254.0" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">REST/HTTPS</text><text x="280.0" y="266.5" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">login e perfil</text>
+<rect x="714.1" y="331.2" width="81.8" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="755.0" y="341.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">aloca servidor</text>
+<rect x="554.1" y="432.2" width="81.8" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="595.0" y="442.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">fila de espera</text>
+<rect x="172.3" y="432.2" width="25.4" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="185.0" y="442.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">SQL</text>
+<rect x="843.7" y="431.2" width="112.6" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="900.0" y="441.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">resultado da partida</text>
+<rect x="316.5" y="493.8" width="87.0" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="360.0" y="504.2" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">consome eventos</text>
+<rect x="60" y="745" width="650" height="58" rx="3" fill="#FDECEC" stroke="#C9302C" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="72" y="767" font-size="10" fill="#C9302C" font-family="Helvetica, Arial, sans-serif">Decisão central: nenhuma chamada HTTP entre serviços acontece dentro do laço do jogo.</text>
+<text x="72" y="783" font-size="10" fill="#C9302C" font-family="Helvetica, Arial, sans-serif">Matchmaking e perfil são síncronos; a partida roda em UDP e tudo o mais é assíncrono.</text>
+<line x1="55" y1="842" x2="1005" y2="842" stroke="#D5DAE1"/>
+<text x="55" y="860" font-size="11" font-weight="700" fill="#1B1F24" font-family="Helvetica, Arial, sans-serif">Legenda</text>
+<path d="M55 876 L85 876" stroke="#5A626E" stroke-width="1.6" fill="none" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="93" y="880" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">dependência síncrona (REST/HTTPS ou SQL)</text>
+<path d="M55 895 L85 895" stroke="#C9302C" stroke-width="1.6" fill="none" stroke-dasharray="2 5" marker-end="url(#open)"/>
+<text x="93" y="899" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">canal de tempo real — caminho crítico de latência</text>
+<rect x="55" y="907" width="22" height="14" rx="2" fill="#E7F6EC" stroke="#4FA26B" stroke-width="1.4"/>
+<text x="93" y="918" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">servidor autoritativo da partida</text>
+<rect x="55" y="926" width="22" height="14" rx="2" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.4"/>
+<text x="93" y="937" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">serviço de apoio (fora do laço do jogo)</text>
+<rect x="500.0" y="869" width="22" height="14" rx="2" fill="#FFF0E5" stroke="#E08A3C" stroke-width="1.4"/>
+<text x="538.0" y="880" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">cache / infraestrutura</text>
+<rect x="500.0" y="888" width="22" height="14" rx="2" fill="#FFF6E0" stroke="#D6A419" stroke-width="1.4"/>
+<text x="538.0" y="899" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">mensageria assíncrona</text>
+<rect x="500.0" y="907" width="22" height="14" rx="2" fill="#F3EEFF" stroke="#8E74D6" stroke-width="1.4"/>
+<text x="538.0" y="918" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">dado / armazenamento</text>
+</svg>

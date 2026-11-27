@@ -1,0 +1,12 @@
+# sistema
+.DS_Store
+Thumbs.db
+
+# editores
+.vscode/
+.idea/
+*.swp
+
+# backups do draw.io
+*.drawio.bkp
+*.drawio.dtmp
